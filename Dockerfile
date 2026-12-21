@@ -63,7 +63,7 @@ EOF
 
 # Helm schema plugin
 # renovate: datasource=github-releases depName=dadav/helm-schema
-ARG HELM_SCHEMA_GEN_PLUGIN_VERSION=0.24.0
+ARG HELM_SCHEMA_GEN_PLUGIN_VERSION=0.25.0
 RUN <<EOF
 helm plugin install --verify=false --version=${HELM_SCHEMA_GEN_PLUGIN_VERSION} https://github.com/dadav/helm-schema
 helm schema --help
@@ -89,7 +89,7 @@ EOF
 
 # Helm Docs
 # renovate: datasource=github-releases depName=norwoodj/helm-docs
-ARG HELM_DOCS_VERSION=1.15.1
+ARG HELM_DOCS_VERSION=1.16.1
 ENV HELM_DOCS_URL=https://github.com/norwoodj/helm-docs/releases/download/v${HELM_DOCS_VERSION}/helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz
 RUN <<EOF
 curl -LSs "$HELM_DOCS_URL" | tar xz
@@ -144,7 +144,7 @@ EOF
 
 # Fairwinds Polaris
 # renovate: datasource=github-releases depName=FairwindsOps/polaris
-ARG POLARIS_VERSION=v10.2.8
+ARG POLARIS_VERSION=v10.2.9
 ENV POLARIS_URL=https://github.com/FairwindsOps/polaris/releases/download/${POLARIS_VERSION}/polaris_${POLARIS_VERSION#v}_linux_amd64.tar.gz
 RUN <<EOF
 curl -LSs "$POLARIS_URL" | tar xz
@@ -199,7 +199,7 @@ EOF
 
 # Nova
 # renovate: datasource=github-releases depName=FairwindsOps/nova
-ARG NOVA_VERSION=3.12.5
+ARG NOVA_VERSION=3.13.1
 ENV NOVA_URL=https://github.com/FairwindsOps/nova/releases/download/v${NOVA_VERSION}/nova_${NOVA_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -LSs "$NOVA_URL" | tar xz
@@ -264,7 +264,7 @@ EOF
 
 # kubescape
 # renovate: datasource=github-releases depName=kubescape/kubescape
-ARG KUBESCAPE_VERSION=4.0.21
+ARG KUBESCAPE_VERSION=4.0.23
 ENV KUBESCAPE_URL=https://github.com/kubescape/kubescape/releases/download/v${KUBESCAPE_VERSION}/kubescape_${KUBESCAPE_VERSION}_linux_amd64 \
     KS_CACHE_DIR=/opt/kubescape
 # download all frameworks, exceptions, controls-inputs and attack-tracks to $KS_CACHE_DIR
@@ -279,7 +279,7 @@ EOF
 
 # gomplate
 # renovate: datasource=github-releases depName=hairyhenderson/gomplate
-ARG GOMPLATE_VERSION=5.3.1
+ARG GOMPLATE_VERSION=5.3.2
 ENV GOMPLATE_URL=https://github.com/hairyhenderson/gomplate/releases/download/v${GOMPLATE_VERSION}/gomplate_linux-amd64
 RUN <<EOF
 curl -LSsO "$GOMPLATE_URL"
@@ -290,7 +290,7 @@ EOF
 
 # cosign
 # renovate: datasource=github-releases depName=sigstore/cosign
-ARG COSIGN_VERSION=3.1.6
+ARG COSIGN_VERSION=3.1.7
 ENV COSIGN_URL=https://github.com/sigstore/cosign/releases/download/v${COSIGN_VERSION}/cosign-linux-amd64
 RUN <<EOF
 curl -LSsO "$COSIGN_URL"
@@ -301,7 +301,7 @@ EOF
 
 # opa
 # renovate: datasource=github-releases depName=open-policy-agent/opa
-ARG OPA_VERSION=1.23.2
+ARG OPA_VERSION=1.23.3
 ENV OPA_URL=https://github.com/open-policy-agent/opa/releases/download/v${OPA_VERSION}/opa_linux_amd64
 RUN <<EOF
 curl -LSsO "$OPA_URL"
@@ -312,7 +312,7 @@ EOF
 
 # oras
 # renovate: datasource=github-releases depName=oras-project/oras
-ARG ORAS_VERSION=1.4.0
+ARG ORAS_VERSION=1.5.0
 ENV ORAS_URL=https://github.com/oras-project/oras/releases/download/v${ORAS_VERSION}/oras_${ORAS_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -LSs "$ORAS_URL" | tar xz oras
@@ -368,7 +368,7 @@ EOF
 
 # ah cli
 # renovate: datasource=github-releases depName=artifacthub/hub
-ARG AH_CLI_VERSION=1.25.0
+ARG AH_CLI_VERSION=1.26.0
 ENV AH_CLI_URL=https://github.com/artifacthub/hub/releases/download/v${AH_CLI_VERSION}/ah_${AH_CLI_VERSION}_linux_amd64.tar.gz
 RUN <<EOF
 curl -LSs "$AH_CLI_URL" | tar xz

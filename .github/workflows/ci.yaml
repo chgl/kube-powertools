@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build:
-    uses: miracum/.github/.github/workflows/standard-build.yaml@b1cdbae2ba7b6c3603b4f4f700a31053a84fb058 # v1.33.0
+    uses: miracum/.github/.github/workflows/standard-build.yaml@e8c5415311bc15d1e4110b2e23c71e336b121253 # v1.33.2
     permissions:
       contents: write
       id-token: write
@@ -26,7 +26,7 @@ jobs:
       enable-upload-test-image: false
 
   lint:
-    uses: chgl/.github/.github/workflows/standard-lint.yaml@bbbfc2dc63f233ed876dd217b0a6c726fa367ccf # v1.11.75
+    uses: chgl/.github/.github/workflows/standard-lint.yaml@8fde64c1d260a0b030c2392def321fc3caf2aa92 # v1.11.80
     permissions:
       contents: read
       pull-requests: write
@@ -41,7 +41,7 @@ jobs:
       github-token: ${{ secrets.GITHUB_TOKEN }}
 
   release:
-    uses: chgl/.github/.github/workflows/standard-release.yaml@bbbfc2dc63f233ed876dd217b0a6c726fa367ccf # v1.11.75
+    uses: chgl/.github/.github/workflows/standard-release.yaml@8fde64c1d260a0b030c2392def321fc3caf2aa92 # v1.11.80
     needs:
       - build
     permissions:
